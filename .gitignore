@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+outputs/**/trailer.db
+outputs/trailer.db
+outputs/**/.lock
+outputs/**/*.part*
+outputs/demo_run/
+outputs/storyboards/trailer_director_srt_smoke/

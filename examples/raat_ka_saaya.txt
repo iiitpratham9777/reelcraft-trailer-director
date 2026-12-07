@@ -1,0 +1,65 @@
+TITLE: Raat Ka Saaya
+GENRE: Thriller
+LOGLINE: Ek bhai apni gayab behen ko dhoondhne ek shraapit haveli mein aata hai, jahan har kamre ka apna ek raaz hai.
+
+SCENE 1 | 00:01:30-00:03:10 | EXT. HAVELI GATE - DUSK
+ACTION: Ravi ek purane lohe ke gate ke saamne rukta hai. Hawa mein sannata hai.
+ACTION: Gate khud-ba-khud chargraata hua khulta hai.
+RAVI: Meera yahin aayi thi. Teen din se uski koi khabar nahi.
+THAKUR: Is haveli mein jo aata hai, wapas nahi jaata.
+
+SCENE 2 | 00:04:20-00:06:00 | INT. HAVELI HALL - NIGHT
+ACTION: Lambi dining table par sab chup hain. Thakur dheere se muskurata hai.
+ACTION: Kaali ke haath se plate girti hai. Poora hall sannate mein doob jaata hai.
+KAALI: Raat ko neeche mat jaana, sahab.
+THAKUR: Kaali! Chup raho!
+
+SCENE 3 | 00:09:00-00:10:30 | INT. KITCHEN - NIGHT
+ACTION: Ravi akela baitha hai, Meera ki purani photo haath mein hai. Uski aankhon mein aansu hain.
+RAVI: Maine usse promise kiya tha, hamesha uska saath dunga.
+RAVI: Maaf kar de Meera, mujhe bahut der ho gayi.
+
+SCENE 4 | 00:14:10-00:16:00 | INT. BASEMENT - NIGHT
+ACTION: Ravi ko deewar ke peeche ek hidden darwaza milta hai. Andhera, footsteps aur ek whisper sunai deta hai.
+ACTION: Torch bujh jaati hai. Peeche se ek cheekh goonjti hai.
+RAVI: Koi hai? Kaun hai wahan?
+VOICE: Wapas ja... abhi bhi waqt hai.
+
+SCENE 5 | 00:19:40-00:21:00 | INT. POLICE STATION - DAY
+ACTION: Inspector file band karke mez par patakta hai. Ravi gusse mein hai.
+INSPECTOR: Case band ho chuka hai, Ravi. Ghar wapas jao.
+RAVI: Meri behen ka case band nahi hua hai!
+
+SCENE 6 | 00:24:00-00:26:30 | EXT. FOREST - NIGHT
+ACTION: Naqaabposh log Ravi ke peeche bhaag rahe hain. Gunshot goonjta hai. Ravi khai ke upar se jump karta hai.
+ACTION: Chase ke beech ek gaadi ka crash hota hai, aag ki lapten uthti hain.
+RAVI: Bhaag! Rukna mat!
+
+SCENE 7 | 00:29:30-00:31:00 | INT. TEMPLE - DAY
+ACTION: Kaali mandir mein ghutno ke bal baithi hai, dheemi awaaz mein ek raaz batati hai.
+KAALI: Meera ke baare mein sach is haveli ki neev mein dafan hai.
+RAVI: Tum yeh sab pehle kyun nahi bataya?
+
+SCENE 8 | 00:33:00-00:34:30 | EXT. RAILWAY STATION - DAY
+ACTION: Ravi ghar wapas jaane ka ticket haath mein leke khada hai. Bheed mein se koi usse ghoor raha hai.
+ACTION: Ek parchhai uski taraf badhti hai, train ki seeti goonjti hai.
+RAVI: Yeh meri behen ki handwriting hai... usne mujhe bulaya tha.
+
+SCENE 9 | 00:36:00-00:38:00 | INT. LIBRARY - NIGHT
+ACTION: Library mein aag lag jaati hai. Ravi aur Thakur ke guards ke beech zabardast fight hoti hai.
+ACTION: Ek dhamaka hota hai aur kitabon ki almari Ravi par gir padti hai.
+RAVI: Mujhe diary chahiye, chahe jaan chali jaaye!
+GUARD: Maar do isse!
+
+SCENE 10 | 00:39:30-00:41:30 | INT. ROOFTOP - NIGHT
+ACTION: Thakur aur Ravi chhat ke kinare par aamne-saamne hain. Tez hawa chal rahi hai.
+THAKUR: Asli qaatil main nahi, Inspector hai. Tum shuru se galat the.
+RAVI: Tum jhooth bol rahe ho!
+
+SCENE 11 | 00:42:00-00:43:30 | INT. SECRET CHAMBER - NIGHT
+ACTION: Ravi ko Meera mil jaati hai. Aansuon ke saath ek emotional reunion hota hai, dono gale lagte hain.
+MEERA: Bhaiya... tum aa gaye.
+
+SCENE 12 | 00:44:00-00:45:30 | EXT. HAVELI - DAWN
+ACTION: Haveli burns down. Thakur aag mein dies karta hai jabki Ravi aur Meera bahar nikalte hain.
+RAVI: Ab sab khatam ho gaya.

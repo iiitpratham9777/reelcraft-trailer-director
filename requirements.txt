@@ -1,0 +1,13 @@
+numpy>=1.26
+opencv-python-headless>=4.8
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2
+# dev
+pytest>=8
+httpx>=0.27
+# optional: semantic relevance against your logline (backend="clip")
+# open_clip_torch
+# torch
+# pillow
+# system: ffmpeg + ffprobe on PATH

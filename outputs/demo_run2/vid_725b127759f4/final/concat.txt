@@ -1,0 +1,3 @@
+file 'C:\Users\Asus\Downloads\trailer_director\trailer_director\outputs\demo_run2\vid_725b127759f4\segments\vid_725b127759f4_seg_000000_000144_v1.0.0\render\clip.mp4'
+file 'C:\Users\Asus\Downloads\trailer_director\trailer_director\outputs\demo_run2\vid_725b127759f4\segments\vid_725b127759f4_seg_000144_000288_v1.0.0\render\clip.mp4'
+file 'C:\Users\Asus\Downloads\trailer_director\trailer_director\outputs\demo_run2\vid_725b127759f4\segments\vid_725b127759f4_seg_000288_000432_v1.0.0\render\clip.mp4'

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "planned_duration_s": 10.0,
+  "probe": {
+    "duration_s": 10.02322,
+    "fps": 24.0,
+    "has_audio": true,
+    "height": 720,
+    "size_bytes": 2624664,
+    "video_codec": "h264",
+    "width": 1280
+  },
+  "problems": [],
+  "segments": 3
+}

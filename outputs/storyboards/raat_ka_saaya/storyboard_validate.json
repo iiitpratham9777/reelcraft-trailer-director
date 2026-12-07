@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "check": "duration within 8% of target",
+      "passed": true,
+      "detail": "60.00s vs 60.00s"
+    },
+    {
+      "check": "selected scenes are spoiler-safe",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "trailer timeline is contiguous",
+      "passed": true,
+      "detail": "16 cuts"
+    },
+    {
+      "check": "all source windows have positive duration",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "all four acts represented when at least four scenes are selected",
+      "passed": true,
+      "detail": "ESCALATION, HOOK, MONTAGE, SETUP"
+    },
+    {
+      "check": "at least three dialogue hooks available",
+      "passed": true,
+      "detail": "6 clips have a quote"
+    }
+  ],
+  "warnings": []
+}

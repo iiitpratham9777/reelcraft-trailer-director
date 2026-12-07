@@ -1,0 +1,66 @@
+{
+  "mean_final_score": 0.4685,
+  "ordering": [
+    "vid_725b127759f4_seg_000000_000144_v1.0.0",
+    "vid_725b127759f4_seg_000144_000288_v1.0.0",
+    "vid_725b127759f4_seg_000288_000432_v1.0.0"
+  ],
+  "pipeline_version": "1.0.0",
+  "selected_segments": [
+    {
+      "clip_duration_s": 4.0,
+      "clip_offset_s": 1.5,
+      "end_s": 6.0,
+      "reasoning": "final=0.77; strongest signal=visual_quality; diversity vs earlier picks=1.00",
+      "scores": {
+        "action_intensity": 1.0,
+        "aesthetic_score": 1.0,
+        "diversity": 1.0,
+        "final": 0.7675,
+        "semantic_relevance": 0.4497,
+        "temporal_importance": 0.3263,
+        "visual_quality": 1.0
+      },
+      "segment_id": "vid_725b127759f4_seg_000000_000144_v1.0.0",
+      "start_s": 0.0
+    },
+    {
+      "clip_duration_s": 4.0,
+      "clip_offset_s": 2.0,
+      "end_s": 12.0,
+      "reasoning": "final=0.41; strongest signal=semantic_relevance; diversity vs earlier picks=0.13",
+      "scores": {
+        "action_intensity": 0.393,
+        "aesthetic_score": 0.0,
+        "diversity": 0.1322,
+        "final": 0.4116,
+        "semantic_relevance": 1.0,
+        "temporal_importance": 0.3944,
+        "visual_quality": 0.0
+      },
+      "segment_id": "vid_725b127759f4_seg_000144_000288_v1.0.0",
+      "start_s": 6.0
+    },
+    {
+      "clip_duration_s": 2.0,
+      "clip_offset_s": 0.0,
+      "end_s": 18.0,
+      "reasoning": "final=0.23; strongest signal=temporal_importance; diversity vs earlier picks=0.21",
+      "scores": {
+        "action_intensity": 0.0,
+        "aesthetic_score": 0.6442,
+        "diversity": 0.2144,
+        "final": 0.2265,
+        "semantic_relevance": 0.0,
+        "temporal_importance": 0.8525,
+        "visual_quality": 0.1159
+      },
+      "segment_id": "vid_725b127759f4_seg_000288_000432_v1.0.0",
+      "start_s": 12.0
+    }
+  ],
+  "structure": "hook -> build (chronological) -> climax (max action) -> button",
+  "target_duration_s": 10.0,
+  "total_duration_s": 10.0,
+  "video_id": "vid_725b127759f4"
+}

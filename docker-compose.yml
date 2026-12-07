@@ -1,0 +1,6 @@
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["./data:/data", "./videos:/videos:ro"]
+    environment: { TD_WORKDIR: /data, TD_WORKERS: "4" }

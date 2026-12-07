@@ -1,0 +1,33 @@
+{
+  "fps": 24.0,
+  "segments": [
+    {
+      "end_s": 6.0,
+      "frame_end": 144,
+      "frame_start": 0,
+      "pipeline_version": "1.0.0",
+      "segment_id": "vid_725b127759f4_seg_000000_000144_v1.0.0",
+      "start_s": 0.0,
+      "video_id": "vid_725b127759f4"
+    },
+    {
+      "end_s": 12.0,
+      "frame_end": 288,
+      "frame_start": 144,
+      "pipeline_version": "1.0.0",
+      "segment_id": "vid_725b127759f4_seg_000144_000288_v1.0.0",
+      "start_s": 6.0,
+      "video_id": "vid_725b127759f4"
+    },
+    {
+      "end_s": 18.0,
+      "frame_end": 432,
+      "frame_start": 288,
+      "pipeline_version": "1.0.0",
+      "segment_id": "vid_725b127759f4_seg_000288_000432_v1.0.0",
+      "start_s": 12.0,
+      "video_id": "vid_725b127759f4"
+    }
+  ],
+  "total_frames": 432
+}

@@ -1,0 +1,929 @@
+{
+  "meta": {
+    "title": "Raat Ka Saaya",
+    "genre": "Thriller",
+    "logline": "Ek bhai apni gayab behen ko dhoondhne ek shraapit haveli mein aata hai, jahan har kamre ka apna ek raaz hai.",
+    "input_format": "script",
+    "target_duration_s": 60.0,
+    "actual_duration_s": 60.0,
+    "actual_duration_tc": "00:01:00.0",
+    "title_card_s": 5.0,
+    "n_source_scenes": 12,
+    "n_clips": 7,
+    "n_cuts": 16,
+    "cut_scale": 1.46667,
+    "estimated_source_footage_s": 55.0
+  },
+  "strategy": [
+    {
+      "act": "HOOK",
+      "label": "Cold Open / Hook",
+      "tempo": "slow",
+      "bpm": 60,
+      "camera_language": "Slow push-in, wide static frames, shallow depth of field",
+      "scenes": [
+        4
+      ]
+    },
+    {
+      "act": "SETUP",
+      "label": "World & Stakes",
+      "tempo": "medium",
+      "bpm": 80,
+      "camera_language": "Handheld close-ups, warm-to-cold colour shift",
+      "scenes": [
+        3,
+        8
+      ]
+    },
+    {
+      "act": "ESCALATION",
+      "label": "Escalation",
+      "tempo": "building",
+      "bpm": 100,
+      "camera_language": "Tracking shots, dutch angles, tightening framing",
+      "scenes": [
+        1
+      ]
+    },
+    {
+      "act": "MONTAGE",
+      "label": "Climax Montage",
+      "tempo": "fast",
+      "bpm": 130,
+      "camera_language": "Rapid whip-pans, quick inserts, strobing light",
+      "scenes": [
+        6,
+        9,
+        7
+      ]
+    }
+  ],
+  "storyboard": [
+    {
+      "order": 1,
+      "act": "HOOK",
+      "act_label": "Cold Open / Hook",
+      "tempo": "slow",
+      "source_scene": {
+        "scene_no": 4,
+        "heading": "INT. BASEMENT - NIGHT",
+        "episode_tc": "00:14:10 - 00:16:00"
+      },
+      "dominant_mood": "suspense",
+      "trailer_score": 0.56,
+      "characters": [
+        "Ravi",
+        "Voice"
+      ],
+      "visual_description": "Slow push-in, wide static frames, shallow depth of field. Ravi ko deewar ke peeche ek hidden darwaza milta hai.",
+      "audio": {
+        "music_cue": "Sparse low drone + distant heartbeat, a single piano note every 4 beats",
+        "bpm": 60,
+        "sfx": "creaking door, whisper layers, distant footsteps, low rumble"
+      },
+      "dialogue_vo": {
+        "speaker": "Ravi",
+        "line": "Koi hai? Kaun hai wahan?"
+      },
+      "transition_out": "Slow fade from black",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 0.0,
+          "trailer_out": 7.333,
+          "trailer_in_tc": "00:00:00.000",
+          "trailer_out_tc": "00:00:07.333",
+          "source_in_s": 901.333,
+          "source_out_s": 908.667,
+          "source_in_tc": "00:15:01.333",
+          "source_out_tc": "00:15:08.667",
+          "duration_s": 7.333
+        }
+      ],
+      "clip_start": 0.0,
+      "clip_end": 7.333
+    },
+    {
+      "order": 2,
+      "act": "SETUP",
+      "act_label": "World & Stakes",
+      "tempo": "medium",
+      "source_scene": {
+        "scene_no": 3,
+        "heading": "INT. KITCHEN - NIGHT",
+        "episode_tc": "00:09:00 - 00:10:30"
+      },
+      "dominant_mood": "emotion",
+      "trailer_score": 0.3357,
+      "characters": [
+        "Meera",
+        "Ravi"
+      ],
+      "visual_description": "Handheld close-ups, warm-to-cold colour shift. Ravi akela baitha hai, Meera ki purani photo haath mein hai.",
+      "audio": {
+        "music_cue": "Cello motif enters, soft pulse builds under the dialogue",
+        "bpm": 80,
+        "sfx": "soft breath, room tone, faint sob, muffled piano"
+      },
+      "dialogue_vo": {
+        "speaker": "Ravi",
+        "line": "Maine usse promise kiya tha, hamesha uska saath dunga."
+      },
+      "transition_out": "Cross dissolve",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 7.333,
+          "trailer_out": 12.467,
+          "trailer_in_tc": "00:00:07.333",
+          "trailer_out_tc": "00:00:12.467",
+          "source_in_s": 559.933,
+          "source_out_s": 565.067,
+          "source_in_tc": "00:09:19.933",
+          "source_out_tc": "00:09:25.067",
+          "duration_s": 5.133
+        },
+        {
+          "cut": 2,
+          "trailer_in": 12.467,
+          "trailer_out": 17.6,
+          "trailer_in_tc": "00:00:12.467",
+          "trailer_out_tc": "00:00:17.600",
+          "source_in_s": 604.933,
+          "source_out_s": 610.067,
+          "source_in_tc": "00:10:04.933",
+          "source_out_tc": "00:10:10.067",
+          "duration_s": 5.133
+        }
+      ],
+      "clip_start": 7.333,
+      "clip_end": 17.6
+    },
+    {
+      "order": 3,
+      "act": "SETUP",
+      "act_label": "World & Stakes",
+      "tempo": "medium",
+      "source_scene": {
+        "scene_no": 8,
+        "heading": "EXT. RAILWAY STATION - DAY",
+        "episode_tc": "00:33:00 - 00:34:30"
+      },
+      "dominant_mood": "emotion",
+      "trailer_score": 0.2731,
+      "characters": [
+        "Ravi"
+      ],
+      "visual_description": "Handheld close-ups, warm-to-cold colour shift. Ravi ghar wapas jaane ka ticket haath mein leke khada hai.",
+      "audio": {
+        "music_cue": "Cello motif enters, soft pulse builds under the dialogue",
+        "bpm": 80,
+        "sfx": "soft breath, room tone, faint sob, muffled piano"
+      },
+      "dialogue_vo": {
+        "speaker": "Ravi",
+        "line": "Yeh meri behen ki handwriting hai... usne mujhe bulaya tha."
+      },
+      "transition_out": "Cross dissolve",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 17.6,
+          "trailer_out": 22.733,
+          "trailer_in_tc": "00:00:17.600",
+          "trailer_out_tc": "00:00:22.733",
+          "source_in_s": 1999.933,
+          "source_out_s": 2005.067,
+          "source_in_tc": "00:33:19.933",
+          "source_out_tc": "00:33:25.067",
+          "duration_s": 5.133
+        },
+        {
+          "cut": 2,
+          "trailer_in": 22.733,
+          "trailer_out": 27.867,
+          "trailer_in_tc": "00:00:22.733",
+          "trailer_out_tc": "00:00:27.867",
+          "source_in_s": 2044.933,
+          "source_out_s": 2050.067,
+          "source_in_tc": "00:34:04.933",
+          "source_out_tc": "00:34:10.067",
+          "duration_s": 5.133
+        }
+      ],
+      "clip_start": 17.6,
+      "clip_end": 27.867
+    },
+    {
+      "order": 4,
+      "act": "ESCALATION",
+      "act_label": "Escalation",
+      "tempo": "building",
+      "source_scene": {
+        "scene_no": 1,
+        "heading": "EXT. HAVELI GATE - DUSK",
+        "episode_tc": "00:01:30 - 00:03:10"
+      },
+      "dominant_mood": "suspense",
+      "trailer_score": 0.3694,
+      "characters": [
+        "Meera",
+        "Ravi",
+        "Thakur"
+      ],
+      "visual_description": "Tracking shots, dutch angles, tightening framing. Ravi ek purane lohe ke gate ke saamne rukta hai.",
+      "audio": {
+        "music_cue": "Rising strings, percussive ticks, and riser FX",
+        "bpm": 100,
+        "sfx": "creaking door, whisper layers, distant footsteps, low rumble"
+      },
+      "dialogue_vo": {
+        "speaker": "Ravi",
+        "line": "Meera yahin aayi thi. Teen din se uski koi khabar nahi."
+      },
+      "transition_out": "Hard cut on beat",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 27.867,
+          "trailer_out": 31.533,
+          "trailer_in_tc": "00:00:27.867",
+          "trailer_out_tc": "00:00:31.533",
+          "source_in_s": 113.167,
+          "source_out_s": 116.833,
+          "source_in_tc": "00:01:53.167",
+          "source_out_tc": "00:01:56.833",
+          "duration_s": 3.667
+        },
+        {
+          "cut": 2,
+          "trailer_in": 31.533,
+          "trailer_out": 35.2,
+          "trailer_in_tc": "00:00:31.533",
+          "trailer_out_tc": "00:00:35.200",
+          "source_in_s": 163.167,
+          "source_out_s": 166.833,
+          "source_in_tc": "00:02:43.167",
+          "source_out_tc": "00:02:46.833",
+          "duration_s": 3.667
+        }
+      ],
+      "clip_start": 27.867,
+      "clip_end": 35.2
+    },
+    {
+      "order": 5,
+      "act": "MONTAGE",
+      "act_label": "Climax Montage",
+      "tempo": "fast",
+      "source_scene": {
+        "scene_no": 7,
+        "heading": "INT. TEMPLE - DAY",
+        "episode_tc": "00:29:30 - 00:31:00"
+      },
+      "dominant_mood": "suspense",
+      "trailer_score": 0.3636,
+      "characters": [
+        "Kaali",
+        "Meera",
+        "Ravi"
+      ],
+      "visual_description": "Rapid whip-pans, quick inserts, strobing light. Kaali mandir mein ghutno ke bal baithi hai, dheemi awaaz mein ek raaz batati hai.",
+      "audio": {
+        "music_cue": "Full orchestral hits + heavy percussion, braams on every cut",
+        "bpm": 130,
+        "sfx": "creaking door, whisper layers, distant footsteps, low rumble"
+      },
+      "dialogue_vo": {
+        "speaker": "Kaali",
+        "line": "Meera ke baare mein sach is haveli ki neev mein dafan hai."
+      },
+      "transition_out": "Smash cut",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 35.2,
+          "trailer_out": 37.4,
+          "trailer_in_tc": "00:00:35.200",
+          "trailer_out_tc": "00:00:37.400",
+          "source_in_s": 1783.9,
+          "source_out_s": 1786.1,
+          "source_in_tc": "00:29:43.900",
+          "source_out_tc": "00:29:46.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 2,
+          "trailer_in": 37.4,
+          "trailer_out": 39.6,
+          "trailer_in_tc": "00:00:37.400",
+          "trailer_out_tc": "00:00:39.600",
+          "source_in_s": 1813.9,
+          "source_out_s": 1816.1,
+          "source_in_tc": "00:30:13.900",
+          "source_out_tc": "00:30:16.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 3,
+          "trailer_in": 39.6,
+          "trailer_out": 41.8,
+          "trailer_in_tc": "00:00:39.600",
+          "trailer_out_tc": "00:00:41.800",
+          "source_in_s": 1843.9,
+          "source_out_s": 1846.1,
+          "source_in_tc": "00:30:43.900",
+          "source_out_tc": "00:30:46.100",
+          "duration_s": 2.2
+        }
+      ],
+      "clip_start": 35.2,
+      "clip_end": 41.8
+    },
+    {
+      "order": 6,
+      "act": "MONTAGE",
+      "act_label": "Climax Montage",
+      "tempo": "fast",
+      "source_scene": {
+        "scene_no": 9,
+        "heading": "INT. LIBRARY - NIGHT",
+        "episode_tc": "00:36:00 - 00:38:00"
+      },
+      "dominant_mood": "action",
+      "trailer_score": 0.392,
+      "characters": [
+        "Guard",
+        "Ravi",
+        "Thakur"
+      ],
+      "visual_description": "Rapid whip-pans, quick inserts, strobing light. Library mein aag lag jaati hai.",
+      "audio": {
+        "music_cue": "Full orchestral hits + heavy percussion, braams on every cut",
+        "bpm": 130,
+        "sfx": "gunshot crack, rapid footsteps, impact hits, debris"
+      },
+      "dialogue_vo": {
+        "speaker": "Ravi",
+        "line": "Mujhe diary chahiye, chahe jaan chali jaaye!"
+      },
+      "transition_out": "Smash cut",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 41.8,
+          "trailer_out": 44.0,
+          "trailer_in_tc": "00:00:41.800",
+          "trailer_out_tc": "00:00:44.000",
+          "source_in_s": 2178.9,
+          "source_out_s": 2181.1,
+          "source_in_tc": "00:36:18.900",
+          "source_out_tc": "00:36:21.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 2,
+          "trailer_in": 44.0,
+          "trailer_out": 46.2,
+          "trailer_in_tc": "00:00:44.000",
+          "trailer_out_tc": "00:00:46.200",
+          "source_in_s": 2218.9,
+          "source_out_s": 2221.1,
+          "source_in_tc": "00:36:58.900",
+          "source_out_tc": "00:37:01.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 3,
+          "trailer_in": 46.2,
+          "trailer_out": 48.4,
+          "trailer_in_tc": "00:00:46.200",
+          "trailer_out_tc": "00:00:48.400",
+          "source_in_s": 2258.9,
+          "source_out_s": 2261.1,
+          "source_in_tc": "00:37:38.900",
+          "source_out_tc": "00:37:41.100",
+          "duration_s": 2.2
+        }
+      ],
+      "clip_start": 41.8,
+      "clip_end": 48.4
+    },
+    {
+      "order": 7,
+      "act": "MONTAGE",
+      "act_label": "Climax Montage",
+      "tempo": "fast",
+      "source_scene": {
+        "scene_no": 6,
+        "heading": "EXT. FOREST - NIGHT",
+        "episode_tc": "00:24:00 - 00:26:30"
+      },
+      "dominant_mood": "action",
+      "trailer_score": 0.4,
+      "characters": [
+        "Ravi"
+      ],
+      "visual_description": "Rapid whip-pans, quick inserts, strobing light. Naqaabposh log Ravi ke peeche bhaag rahe hain.",
+      "audio": {
+        "music_cue": "Full orchestral hits + heavy percussion, braams on every cut",
+        "bpm": 130,
+        "sfx": "gunshot crack, rapid footsteps, impact hits, debris"
+      },
+      "dialogue_vo": null,
+      "transition_out": "Smash cut",
+      "cuts": [
+        {
+          "cut": 1,
+          "trailer_in": 48.4,
+          "trailer_out": 50.6,
+          "trailer_in_tc": "00:00:48.400",
+          "trailer_out_tc": "00:00:50.600",
+          "source_in_s": 1463.9,
+          "source_out_s": 1466.1,
+          "source_in_tc": "00:24:23.900",
+          "source_out_tc": "00:24:26.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 2,
+          "trailer_in": 50.6,
+          "trailer_out": 52.8,
+          "trailer_in_tc": "00:00:50.600",
+          "trailer_out_tc": "00:00:52.800",
+          "source_in_s": 1513.9,
+          "source_out_s": 1516.1,
+          "source_in_tc": "00:25:13.900",
+          "source_out_tc": "00:25:16.100",
+          "duration_s": 2.2
+        },
+        {
+          "cut": 3,
+          "trailer_in": 52.8,
+          "trailer_out": 55.0,
+          "trailer_in_tc": "00:00:52.800",
+          "trailer_out_tc": "00:00:55.000",
+          "source_in_s": 1563.9,
+          "source_out_s": 1566.1,
+          "source_in_tc": "00:26:03.900",
+          "source_out_tc": "00:26:06.100",
+          "duration_s": 2.2
+        }
+      ],
+      "clip_start": 48.4,
+      "clip_end": 55.0
+    }
+  ],
+  "music_cues": [
+    {
+      "type": "music_segment",
+      "act": "HOOK",
+      "start_tc": "00:00:00.0",
+      "end_tc": "00:00:07.3",
+      "bpm": 60,
+      "description": "Sparse low drone + distant heartbeat, a single piano note every 4 beats"
+    },
+    {
+      "type": "music_segment",
+      "act": "SETUP",
+      "start_tc": "00:00:07.3",
+      "end_tc": "00:00:27.9",
+      "bpm": 80,
+      "description": "Cello motif enters, soft pulse builds under the dialogue"
+    },
+    {
+      "type": "music_segment",
+      "act": "ESCALATION",
+      "start_tc": "00:00:27.9",
+      "end_tc": "00:00:35.2",
+      "bpm": 100,
+      "description": "Rising strings, percussive ticks, and riser FX"
+    },
+    {
+      "type": "music_segment",
+      "act": "MONTAGE",
+      "start_tc": "00:00:35.2",
+      "end_tc": "00:00:55.0",
+      "bpm": 130,
+      "description": "Full orchestral hits + heavy percussion, braams on every cut"
+    },
+    {
+      "type": "silence_hit",
+      "start_tc": "00:00:34.4",
+      "end_tc": "00:00:35.2",
+      "description": "Music drops out; a heartbeat and sub-bass swell lead into the montage"
+    },
+    {
+      "type": "stinger",
+      "start_tc": "00:00:55.0",
+      "end_tc": "00:01:00.0",
+      "description": "Single deep braam hit with a long reverb tail over the title card"
+    }
+  ],
+  "title_card": {
+    "start_tc": "00:00:55.0",
+    "end_tc": "00:01:00.0",
+    "title": "Raat Ka Saaya",
+    "tagline": "Ek bhai apni gayab behen ko dhoondhne ek shraapit haveli mein aata hai, jahan har kamre ka apna ek raaz hai.",
+    "end_line": "Coming soon"
+  },
+  "selection_report": [
+    {
+      "scene": 1,
+      "heading": "EXT. HAVELI GATE - DUSK",
+      "dominant": "suspense",
+      "score": 0.3694,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong suspense (score 0.37)"
+    },
+    {
+      "scene": 2,
+      "heading": "INT. HAVELI HALL - NIGHT",
+      "dominant": "suspense",
+      "score": 0.3138,
+      "spoiler_risk": 0.0,
+      "decision": "Skipped: lower score or reduced variety (score 0.31)"
+    },
+    {
+      "scene": 3,
+      "heading": "INT. KITCHEN - NIGHT",
+      "dominant": "emotion",
+      "score": 0.3357,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong emotion (score 0.34)"
+    },
+    {
+      "scene": 4,
+      "heading": "INT. BASEMENT - NIGHT",
+      "dominant": "suspense",
+      "score": 0.56,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong suspense (score 0.56)"
+    },
+    {
+      "scene": 5,
+      "heading": "INT. POLICE STATION - DAY",
+      "dominant": "emotion",
+      "score": 0.1606,
+      "spoiler_risk": 0.0,
+      "decision": "Skipped: lower score or reduced variety (score 0.16)"
+    },
+    {
+      "scene": 6,
+      "heading": "EXT. FOREST - NIGHT",
+      "dominant": "action",
+      "score": 0.4,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong action (score 0.40)"
+    },
+    {
+      "scene": 7,
+      "heading": "INT. TEMPLE - DAY",
+      "dominant": "suspense",
+      "score": 0.3636,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong suspense (score 0.36)"
+    },
+    {
+      "scene": 8,
+      "heading": "EXT. RAILWAY STATION - DAY",
+      "dominant": "emotion",
+      "score": 0.2731,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong emotion (score 0.27)"
+    },
+    {
+      "scene": 9,
+      "heading": "INT. LIBRARY - NIGHT",
+      "dominant": "action",
+      "score": 0.392,
+      "spoiler_risk": 0.0,
+      "decision": "Picked: strong action (score 0.39)"
+    },
+    {
+      "scene": 10,
+      "heading": "INT. ROOFTOP - NIGHT",
+      "dominant": "action",
+      "score": 0.0,
+      "spoiler_risk": 1.0,
+      "decision": "Blocked: spoiler/twist/climax risk"
+    },
+    {
+      "scene": 11,
+      "heading": "INT. SECRET CHAMBER - NIGHT",
+      "dominant": "emotion",
+      "score": 0.0,
+      "spoiler_risk": 1.0,
+      "decision": "Blocked: spoiler/twist/climax risk"
+    },
+    {
+      "scene": 12,
+      "heading": "EXT. HAVELI - DAWN",
+      "dominant": "action",
+      "score": 0.0,
+      "spoiler_risk": 1.0,
+      "decision": "Blocked: spoiler/twist/climax risk"
+    }
+  ],
+  "scene_scores": [
+    {
+      "scene": 1,
+      "heading": "EXT. HAVELI GATE - DUSK",
+      "start": 90.0,
+      "end": 190.0,
+      "duration": 100.0,
+      "suspense": 0.48750000000000004,
+      "emotion": 0.0,
+      "action": 0.0,
+      "intensity": 0.0,
+      "character": 1.0,
+      "quotability": 0.5,
+      "spoiler_risk": 0.0,
+      "dominant": "suspense",
+      "trailer_score": 0.369375,
+      "characters": [
+        "Meera",
+        "Ravi",
+        "Thakur"
+      ]
+    },
+    {
+      "scene": 2,
+      "heading": "INT. HAVELI HALL - NIGHT",
+      "start": 260.0,
+      "end": 360.0,
+      "duration": 100.0,
+      "suspense": 0.41785714285714287,
+      "emotion": 0.0,
+      "action": 0.10285714285714286,
+      "intensity": 1.0,
+      "character": 0.5000000000000001,
+      "quotability": 0.5,
+      "spoiler_risk": 0.0,
+      "dominant": "suspense",
+      "trailer_score": 0.31375000000000003,
+      "characters": [
+        "Kaali",
+        "Thakur"
+      ]
+    },
+    {
+      "scene": 3,
+      "heading": "INT. KITCHEN - NIGHT",
+      "start": 540.0,
+      "end": 630.0,
+      "duration": 90.0,
+      "suspense": 0.0,
+      "emotion": 0.5392156862745099,
+      "action": 0.0,
+      "intensity": 0.0,
+      "character": 0.5000000000000001,
+      "quotability": 0.7,
+      "spoiler_risk": 0.0,
+      "dominant": "emotion",
+      "trailer_score": 0.33568627450980393,
+      "characters": [
+        "Meera",
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 4,
+      "heading": "INT. BASEMENT - NIGHT",
+      "start": 850.0,
+      "end": 960.0,
+      "duration": 110.0,
+      "suspense": 1.0,
+      "emotion": 0.0,
+      "action": 0.0,
+      "intensity": 0.8974358974358974,
+      "character": 0.5000000000000001,
+      "quotability": 0.6,
+      "spoiler_risk": 0.0,
+      "dominant": "suspense",
+      "trailer_score": 0.5599999999999999,
+      "characters": [
+        "Ravi",
+        "Voice"
+      ]
+    },
+    {
+      "scene": 5,
+      "heading": "INT. POLICE STATION - DAY",
+      "start": 1180.0,
+      "end": 1260.0,
+      "duration": 80.0,
+      "suspense": 0.0,
+      "emotion": 0.12643678160919541,
+      "action": 0.0,
+      "intensity": 0.603448275862069,
+      "character": 0.5000000000000001,
+      "quotability": 0.6,
+      "spoiler_risk": 0.0,
+      "dominant": "emotion",
+      "trailer_score": 0.1605747126436782,
+      "characters": [
+        "Inspector",
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 6,
+      "heading": "EXT. FOREST - NIGHT",
+      "start": 1440.0,
+      "end": 1590.0,
+      "duration": 150.0,
+      "suspense": 0.0,
+      "emotion": 0.0,
+      "action": 1.0,
+      "intensity": 0.9722222222222222,
+      "character": 0.0,
+      "quotability": 0.0,
+      "spoiler_risk": 0.0,
+      "dominant": "action",
+      "trailer_score": 0.4,
+      "characters": [
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 7,
+      "heading": "INT. TEMPLE - DAY",
+      "start": 1770.0,
+      "end": 1860.0,
+      "duration": 90.0,
+      "suspense": 0.4301470588235295,
+      "emotion": 0.0,
+      "action": 0.0,
+      "intensity": 0.5147058823529411,
+      "character": 1.0,
+      "quotability": 0.7,
+      "spoiler_risk": 0.0,
+      "dominant": "suspense",
+      "trailer_score": 0.36356617647058825,
+      "characters": [
+        "Kaali",
+        "Meera",
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 8,
+      "heading": "EXT. RAILWAY STATION - DAY",
+      "start": 1980.0,
+      "end": 2070.0,
+      "duration": 90.0,
+      "suspense": 0.24375000000000002,
+      "emotion": 0.275,
+      "action": 0.0,
+      "intensity": 0.0,
+      "character": 0.0,
+      "quotability": 0.9000000000000001,
+      "spoiler_risk": 0.0,
+      "dominant": "emotion",
+      "trailer_score": 0.27312500000000006,
+      "characters": [
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 9,
+      "heading": "INT. LIBRARY - NIGHT",
+      "start": 2160.0,
+      "end": 2280.0,
+      "duration": 120.0,
+      "suspense": 0.0,
+      "emotion": 0.0,
+      "action": 0.63,
+      "intensity": 0.875,
+      "character": 1.0,
+      "quotability": 0.4,
+      "spoiler_risk": 0.0,
+      "dominant": "action",
+      "trailer_score": 0.392,
+      "characters": [
+        "Guard",
+        "Ravi",
+        "Thakur"
+      ]
+    },
+    {
+      "scene": 10,
+      "heading": "INT. ROOFTOP - NIGHT",
+      "start": 2370.0,
+      "end": 2490.0,
+      "duration": 120.0,
+      "suspense": 0.0,
+      "emotion": 0.0,
+      "action": 0.12,
+      "intensity": 0.5833333333333334,
+      "character": 1.0,
+      "quotability": 0.4,
+      "spoiler_risk": 1.0,
+      "dominant": "action",
+      "trailer_score": 0.0,
+      "characters": [
+        "Inspector",
+        "Ravi",
+        "Thakur"
+      ]
+    },
+    {
+      "scene": 11,
+      "heading": "INT. SECRET CHAMBER - NIGHT",
+      "start": 2520.0,
+      "end": 2610.0,
+      "duration": 90.0,
+      "suspense": 0.0,
+      "emotion": 1.0,
+      "action": 0.0,
+      "intensity": 0.0,
+      "character": 0.5000000000000001,
+      "quotability": 0.5,
+      "spoiler_risk": 1.0,
+      "dominant": "emotion",
+      "trailer_score": 0.0,
+      "characters": [
+        "Meera",
+        "Ravi"
+      ]
+    },
+    {
+      "scene": 12,
+      "heading": "EXT. HAVELI - DAWN",
+      "start": 2640.0,
+      "end": 2730.0,
+      "duration": 90.0,
+      "suspense": 0.0,
+      "emotion": 0.0,
+      "action": 0.17142857142857143,
+      "intensity": 0.0,
+      "character": 1.0,
+      "quotability": 0.0,
+      "spoiler_risk": 1.0,
+      "dominant": "action",
+      "trailer_score": 0.0,
+      "characters": [
+        "Meera",
+        "Ravi",
+        "Thakur"
+      ]
+    }
+  ],
+  "config": {
+    "target_duration_s": 60.0,
+    "title_card_s": 5.0,
+    "n_scenes": 7,
+    "srt_window_s": 90,
+    "spoiler_tail_fraction": 0.85,
+    "spoiler_penalty": 0.6,
+    "spoiler_block_threshold": 0.7,
+    "diversity_penalty_type": 0.12,
+    "diversity_penalty_location": 0.08,
+    "peak_bonus": 0.15,
+    "weights": {
+      "suspense": 0.3,
+      "action": 0.25,
+      "emotion": 0.25,
+      "character": 0.1,
+      "quotability": 0.1
+    }
+  },
+  "validation": {
+    "passed": true,
+    "checks": [
+      {
+        "check": "duration within 8% of target",
+        "passed": true,
+        "detail": "60.00s vs 60.00s"
+      },
+      {
+        "check": "selected scenes are spoiler-safe",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "trailer timeline is contiguous",
+        "passed": true,
+        "detail": "16 cuts"
+      },
+      {
+        "check": "all source windows have positive duration",
+        "passed": true,
+        "detail": ""
+      },
+      {
+        "check": "all four acts represented when at least four scenes are selected",
+        "passed": true,
+        "detail": "ESCALATION, HOOK, MONTAGE, SETUP"
+      },
+      {
+        "check": "at least three dialogue hooks available",
+        "passed": true,
+        "detail": "6 clips have a quote"
+      }
+    ],
+    "warnings": []
+  }
+}
