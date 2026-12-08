@@ -2,8 +2,8 @@
 
 The project supports two inputs:
 
-- **Video -> rendered trailer:** checkpointed, resumable pipeline -> validated `trailer.mp4`.
-- **Screenplay/SRT -> trailer storyboard:** spoiler-aware scene selection -> edit plan, timestamps, music/SFX cues.
+- Video -> rendered trailer: checkpointed, resumable pipeline -> validated `trailer.mp4`.
+- Screenplay/SRT -> trailer storyboard: spoiler-aware scene selection -> edit plan, timestamps, music/SFX cues.
 
     ingest -> detect -> [extract -> analyze] x N segments -> rank -> plan -> [render] x K -> assemble -> validate
 
@@ -63,7 +63,7 @@ Storyboard outputs are written under `outputs/storyboards/<input_name>/`:
 `Final = .30 semantic + .20 quality + .15 action + .15 aesthetic + .10 diversity + .10 temporal`
 Diversity is a set property, so it is applied during greedy selection: `1 - max cosine(candidate, already chosen)`.
 
-**Backends.** `heuristic` (default, CPU-only): quality = Laplacian sharpness/exposure/contrast; action = Farneback flow +
+Backends. `heuristic` (default, CPU-only): quality = Laplacian sharpness/exposure/contrast; action = Farneback flow +
 frame diff; aesthetic = colourfulness/exposure/contrast *proxy*; "semantic" = representativeness vs. the video's centroid
 (it cannot read your logline). `clip` (optional, needs torch + open_clip): real logline-to-frame similarity.
 The `clip` backend is wired in but **not exercised by the test suite**.
