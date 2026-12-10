@@ -57,7 +57,8 @@ Storyboard outputs are written under `outputs/storyboards/<input_name>/`:
 | Corrupt outputs | resume scan re-hashes COMPLETED outputs; mismatch => redo |
 | Stale results | each row stores an input fingerprint (stage config subset + model version + upstream checksums) |
 | Retries | typed: Retryable -> exp. backoff+jitter, bounded; Fatal/unknown -> FAILED, no retry |
-| Graceful degradation | up to `max_failed_segment_ratio` of segments may fail; trailer built without them |
+| Graceful degradation | up to `max_failed_segment_ratio` of segments may fail; 
+trailer built without them |
 
 ## Scoring
 `Final = .30 semantic + .20 quality + .15 action + .15 aesthetic + .10 diversity + .10 temporal`
